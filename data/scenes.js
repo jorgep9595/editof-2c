@@ -53,12 +53,12 @@ const SCENES = {
     background: "assets/images/cinematics/darth-papyrus-reveal.png",
     speaker: "Darth Papyrus",
     lines: [
-      "NYEH  HEH  HEH... LLGASTE TARDE, HUMANO.",
+      "NYEH  HEH  HEH... LLEGASTE TARDE, HUMANO.",
       "TUS AMIGOS YA NO PUEDEN ESCUCHARTE.",
       "INTENTA SI QUIERES... PERO YA NINGUNO RECUERDA QUIÉN ES O POR QUÉ... ¿ES?.",
       "NYEH  HEH  HEH  HEH",
     ],
-    next: "finalTrap"
+    next: "battleRuben"
   },
 
   battleRuben: { type: "battle", battleId: "ruben" },
