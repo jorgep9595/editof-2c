@@ -42,6 +42,19 @@ const albumEntries = [
     message: `¡Feliz cumpleaños Editof!`,
   },
   {
+    name: "Tanket",
+    signature: "Tanket",
+    image: "assets/images/album/recuerdo10.png",
+    message: `FELIZ CUMPLE EDITOOOOOOOFF este regalo es la muestra de afecto que tengo hacia ti.`,
+  },
+  {
+    name: "Nana",
+    signature: "Nana Banana",
+    image: "assets/images/album/recuerdo11.png",
+    message: `Feliz cumpleaños mi amo Editof, el que me azota con látigo encuerado y el que le quiero llenar de mayonesa ese mini elote que tienes, deseo que cumplas más y en vez de aumentar esos números te aumente el pito, para que me hagas tuya y me azotes con él, me pongas como chocolate caliente, se le quiere mi pitín cortito mexicano ❤️ pásala rico como quiero darte
+De Nana para Editof`,
+  },
+  {
     name: "Tanooki",
     signature: "Tanooki",
     image: "assets/images/album/recuerdo7.png",
